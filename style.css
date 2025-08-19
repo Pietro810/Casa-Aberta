@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap'); /*Fonte utilizada no texto*/
+
+*{
+    padding: 0px; /*Define um preenchimento interno de 20 pixels no topo e na base*/
+    margin: 0px; /*Margem*/
+    box-sizing: border-box;
+    overflow-x: hidden; /*Remove o espaço da barra de rolagem*/
+    font-family: "Exo 2", serif; /*Fonte utilizada no site todo*/
+    color: white; /*Cor das letras do site*/
+}
+
+html{
+    scroll-behavior: smooth; /* Ativa a animação suave ao rolar */
+}
+
+header{
+    padding: 20px 0px; /*Define um preenchimento interno de 20 pixels no topo e na base, e 0 pixels nas laterais*/
+    position: fixed; /*Fixa o header na janela do navegador, fazendo com que ele permaneça visível mesmo quando a página é rolada*/
+    width: 100%; /*Largura*/
+    background-color: #1f3755; /*Fundo do menu*/
+    z-index: 9999; /*Um valor alto como 9999 garante que o header fique acima de todos os outros elementos na página*/
+}
+
+header nav ul{
+    list-style: none; /*Remove os marcadores/bullets padrão de listas não ordenadas*/
+    text-align: center; /*Alinha o texto ao centro*/
+}
+
+header nav ul li{
+    display: inline; /*Transforma os itens de lista (que normalmente são elementos de bloco - display: block) em elementos inline*/
+}
+
+header nav ul li a{
+    text-decoration: none; /*Remove qualquer decoração de texto, como sublinhados, que possam estar aplicados aos links (a) dentro dos itens da lista.*/
+    text-transform: uppercase; /*Transforma o texto em letras maiúsculas.*/
+    color: white; /*Define a cor do texto*/
+    font-family: Arial, Helvetica, sans-serif; /*Especifica a família de fontes a ser usada. */
+    padding: 2px 10px; /*Adiciona um preenchimento interno de 2 pixels no topo e na base, e 10 pixels à esquerda e à direita de cada item da lista.*/
+    display: inline-block; /*Faz com que os itens da lista sejam exibidos em linha (um ao lado do outro)*/
+}
+
+header nav ul li a:hover{
+    color: rgb(0, 0, 0); /*Mudar a cor ao passar o mouse em cima da seção*/
+}
+
+section{
+    width: 100%; /*Largura*/
+    height: 740px; /*Altura*/
+}
+
+section,footer{
+    padding-top: 60px; /*Alinhar o espaço superior*/
+    padding-bottom: 60px; /*Alinhar o espaço inferior*/
+}
+
+section:nth-child(odd){
+    background-color: rgb(47, 47, 47); /*Cor do fundo da seção*/
+}
+
+section:nth-child(even){
+    background-color: black; /*Cor do fundo da seção*/
+}
+
+.banner{
+    display: flex; /*Ajuste de acordo com a disposição do espaço*/
+    align-items: center; /*Alinhar na vertical*/
+    justify-content: center; /*Alinhamento na horizontal*/
+}
+
+.banner img{
+    width: 100%; /*Largura*/
+    height: 60%; /*Tamanho do banner altura*/
+} 
+
+.borda0{
+    border: 0px; /*Adicionar uma borda*/
+}
+
+.borda1{
+    border: 1px solid black; /*Adicionar uma borda*/
+}
+
+.borda2{
+    border: 1px solid black; /*Adicionar uma borda*/
+}
+
+.flexivel{
+    display: flex; /*Ajuste de acordo com a disposição do espaço*/
+    flex-direction: row; /*Organiza os elementos de forma de linha*/
+    justify-content: space-between; /*Ajusta o espaço disponível entre os elementos de forma uniforme*/
+}
+
+article{
+    width: 100%; /*Largura*/
+    height: auto;
+    text-align: center; /*Alinhar o texto ao centro*/
+}
+
+.containercursos{
+    justify-content: space-around; /*Alinha os itens ao longo do eixo principal*/
+    align-items: center; /*Alinha os itens ao longo do eixo transversal*/
+    display: flex; /*Organização do código de maneira mais eficiente*/
+    flex-wrap: wrap; /*Permite que os itens se movam para uma nova linha quando não há espaço suficiente no container*/
+    text-align: justify;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+.containercursos2{
+    justify-content: space-around; /*Alinha os itens ao longo do eixo principal*/
+    align-items: center; /*Alinha os itens ao longo do eixo transversal*/
+    display: flex; /*Organização do código de maneira mais eficiente*/
+    flex-wrap: wrap; /*Permite que os itens se movam para uma nova linha quando não há espaço suficiente no container*/
+    text-align: justify;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+.contimg{
+    width: 300px;
+    height: 175px;
+    border-radius: 20px;
+}
+
+.containercursos3{
+    justify-content: space-around; /*Alinha os itens ao longo do eixo principal*/
+    align-items: center; /*Alinha os itens ao longo do eixo transversal*/
+    display: flex; /*Organização do código de maneira mais eficiente*/
+    flex-wrap: wrap; /*Permite que os itens se movam para uma nova linha quando não há espaço suficiente no container*/
+    text-align: justify;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.mini{
+    width: 49%; /*largura*/
+    height: 35%;
+    padding: 10px; /*Define um preenchimento interno de 20 pixels no topo e na base, e 0 pixels nas laterais*/
+    cursor: pointer; /*cursor do mouse ao passar por uma imagem*/
+}
+
+.parallax{
+    background-attachment: fixed; /*Esta propriedade faz com que a imagem de fundo fique fixa em relação à janela de visualização*/
+    background-size: cover; /*A imagem de fundo é dimensionada para cobrir toda a área do elemento, mantendo sua proporção.*/
+    background-repeat: no-repeat; /*Impede que a imagem de fundo se repita.*/
+    background-position: center; /*Centraliza a imagem de fundo no elemento.*/
+} 
+
+.p1{
+    background-image: url(IMG/paralax\ carro.jpg); /*Definir uma imagem de fundo*/
+}
+
+.p2{
+    background-image: url(IMG/paralax\ oficina.jpg); /*Definir uma imagem de fundo*/
+}
+
+h1{
+    text-align: center; /*Alinha o texto ao centro*/
+    font-size: xx-large;
+}
+
+footer{
+    background-color: #1f3755; /*Fundo do rodapé*/
+    width: 100%; /*Largura*/
+    height: 300px; /*Altura*/
+}
+
+.janelaModal{
+    position: fixed; /*Vai estar em uma posição fixa*/
+    top: 0px; /*Alinha o topo do elemento no topo da janela*/
+    left: 0px; /*Alinha a esquerda do elemento no canto esquerdo da janela*/
+    width: 100%; /*Largura*/
+    height: 100%; /*Altura*/
+    overflow: hidden; /*Esconde qualquer conteúdo que ultrapasse os limites do elemento*/
+    padding-top: 115px; /*Adiciona um espaçamento interno (útil para centralizar conteúdo)*/
+    z-index: 99999; /*Garante que o elemento fique acima de todos os outros na página (prioridade máxima)*/
+    background-color: rgba(0, 0, 0, 0.8); /*Cor com transparência*/
+}
+
+
+.mostraJanelaModal{
+    display: block; /*Torna o elemento visível e ocupa toda a largura disponível*/
+}
+
+.escondeJanelaModal{
+    display: none; /*Remove completamente o elemento do fluxo de layout, tornando-o invisível*/
+}
+
+
+.fecharModal{
+    position: absolute; /*Posiciona o elemento de forma absoluta dentro do modal*/
+    top: 15px; /*Distância do topo do modal*/
+    right: 35px; /*Distância da direita do modal*/
+    color: white; /*Cor do texto*/
+    font-weight: bold; /*Texto em negrito*/
+    font-size: 40px; /*Tamanho grande da fonte (40px)*/
+    font-family: Arial, Helvetica, sans-serif; /*Fonte padrão para melhor legibilidade*/
+    cursor: pointer; /*Muda o cursor para "mãozinha"*/
+}
+
+.imgModal{ 
+    margin: auto; /*Margem automática*/
+    display: block; /*Define o elemento como bloco (ocupa toda a largura disponível)*/
+    width: 100%; /*Largura*/
+    max-width:600px; /*Pode chegar no maximo a 600px*/
+}
+
+.txtModal{
+    margin: auto; /*Centraliza o elemento horizontalmente*/
+    margin-top: 20px; /*Adiciona margem no topo*/
+    display: block; /*Define o elemento como bloco (ocupa toda a largura disponível)*/
+    width: 80%; /*Define a largura*/
+    text-align: center; /*Alinha o texto ao centro*/
+    color: white; /*Define a cor do texto*/
+    position: 10px 0px; 
+    height: 150px; /*Define uma altura*/
+    font-family: 'Courier New', Courier, monospace; /*Define a família de fontes*/
+    font-size: 20px; /*Define o tamanho da fonte*/
+}
+
+.sobre{
+   font-weight: normal; /*Não deixar o texto em negrito*/
+   text-align: justify;
+}
+
+    .sobre1{
+    font-weight: normal; /*Não deixar o texto em negrito*/
+    }
